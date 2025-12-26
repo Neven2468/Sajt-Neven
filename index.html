@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moj sajt o automobilima</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #ff4500;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            text-align: center;
+            margin: 10px 0;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #ff4500;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        .car-gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .car-gallery img {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Automobili</h1>
+        <nav>
+            <a href="#">Početna</a>
+            <a href="#">Marke</a>
+            <a href="#">Modeli</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Galerija automobila</h2>
+            <div class="car-gallery">
+                <img src="A_screenshot_displays_a_car-themed_website_in_Serb.png" alt="Automobili">
+            </div>
+        </section>
+
+        <section>
+            <h2>O sajtu</h2>
+            <p>Ovo je školski projekat 3. razreda srednje škole. Na sajtu možete videti različite marke i modele automobila sa informacijama i slikama.</p>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 Moj sajt o automobilima
+    </footer>
+</body>
+</html>
